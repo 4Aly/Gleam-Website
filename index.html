@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <title>Gleam</title>
+  </head>
+  <body>
+    <div class="main">
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container-fluid">
+          <a class="navbar-brand logo" href="#">Gleam</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#features">Features</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+            </ul>
+            <!-- Light/Dark Mode Toggle Button -->
+            <button
+              id="modeToggle"
+              class="btn btn-outline-light ms-3 mode-toggle-btn"
+              type="button"
+            >
+              <i class="fas fa-moon"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+      <!-- Banner -->
+      <div class="banner d-flex align-items-center justify-content-center">
+        <div class="text-center banner-content">
+          <h1 class="display-3 fw-bold mb-3">Gleam</h1>
+          <h2 class="mb-4 tagline">Light That Understands You</h2>
+          <a href="#buy" class="btn btn-primary btn-lg custom-buy-btn"
+            >Buy Now</a
+          >
+        </div>
+      </div>
+      <!-- Features Section -->
+      <section id="features" class="features-section py-7">
+        <div class="container">
+          <h2 class="section-title text-center mb-5">Features</h2>
+          <div class="row g-5">
+            <div class="col-md-4">
+              <div class="feature-card text-center p-5 h-100">
+                <i class="fas fa-lightbulb fa-3x mb-4 feature-icon"></i>
+                <h5 class="fw-bold mb-3">Smart Illumination</h5>
+                <p>
+                  Adapts brightness and color to your mood and environment
+                  automatically.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card text-center p-5 h-100">
+                <i class="fas fa-mobile-alt fa-3x mb-4 feature-icon"></i>
+                <h5 class="fw-bold mb-3">App Control</h5>
+                <p>
+                  Control Gleam from anywhere with our intuitive mobile app.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card text-center p-5 h-100">
+                <i class="fas fa-leaf fa-3x mb-4 feature-icon"></i>
+                <h5 class="fw-bold mb-3">Eco-Friendly</h5>
+                <p>Energy efficient and made from sustainable materials.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About Section -->
+      <section id="about" class="about-section py-7">
+        <div class="container">
+          <h2 class="section-title text-center mb-5">About Gleam</h2>
+          <div class="row justify-content-center">
+            <div class="col-lg-8">
+              <div class="about-card p-5 text-center">
+                <p>
+                  Gleam is smart lighting for modern living.<br />
+                  Comfort, technology, and style—made simple.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Call To Action Section -->
+      <section id="buy" class="py-7">
+        <div class="container text-center">
+          <h2 class="section-title mb-5">Ready to Experience Gleam?</h2>
+          <a
+            href="#buy"
+            class="btn btn-primary btn-lg custom-buy-btn cto-btn"
+            style="font-size: 2rem; padding: 1rem 4rem"
+          >
+            Buy Now
+          </a>
+        </div>
+      </section>
+      <!-- Footer -->
+      <footer class="footer py-4">
+        <div class="container text-center">
+          <span class="footer-text"
+            >&copy; 2025 Gleam. All rights reserved.</span
+          >
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+  </body>
+</html>
